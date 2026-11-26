@@ -64,3 +64,7 @@ All CSS, JavaScript, image, and chapter links use paths compatible with reposito
 ## License
 
 [MIT](LICENSE).
+
+## Citation
+
+Sakhri, A. S. (2026). *Mathematics of Neural Networks* (version 3f0ecf20245d) [Computer software]. Zenodo. [10.5281/zenodo.24566310](https://doi.org/10.5281/zenodo.24566310).
